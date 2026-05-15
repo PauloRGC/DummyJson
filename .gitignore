@@ -1,0 +1,27 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode / JetBrains
+.vscode/
+.idea/
+
+# Dados gerados
+data/export/
+data/interim/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
