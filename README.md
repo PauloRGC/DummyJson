@@ -98,7 +98,8 @@ Tratamentos realizados:
 
 ## Power Bi
 
-![img.png](img.png)
+<img width="1484" height="832" alt="image" src="https://github.com/user-attachments/assets/a927924e-1c69-4fd3-aec2-ff0708260a0d" />
+
 
 As análises exploratórias e dashboards serão desenvolvidos no Power BI.
 
